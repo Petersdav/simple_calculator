@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Simple Calculator</title>
+
+  <!-- Link to external CSS file for styling -->
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+  <!-- Main calculator container -->
+  <div class="calculator">
+    <!-- Display screen to show user input and results -->
+    <input type="text" id="display" disabled />
+
+    <!-- All calculator buttons are grouped inside this div -->
+    <div class="buttons">
+
+      <!-- Each button has a 'data-value' attribute representing its value -->
+      <button class="btn" data-value="7">7</button>
+      <button class="btn" data-value="8">8</button>
+      <button class="btn" data-value="9">9</button>
+      <button class="btn operator" data-value="/">÷</button>
+
+      <button class="btn" data-value="4">4</button>
+      <button class="btn" data-value="5">5</button>
+      <button class="btn" data-value="6">6</button>
+      <button class="btn operator" data-value="*">×</button>
+
+      <button class="btn" data-value="1">1</button>
+      <button class="btn" data-value="2">2</button>
+      <button class="btn" data-value="3">3</button>
+      <button class="btn operator" data-value="-">−</button>
+
+      <button class="btn" data-value="0">0</button>
+      <button class="btn" data-value=".">.</button>
+
+      <!-- Clear button removes all input -->
+      <button id="clear">C</button>
+
+      <button class="btn operator" data-value="+">+</button>
+
+      <!-- Equal button evaluates the expression -->
+      <button id="equal">=</button>
+    </div>
+  </div>
+
+  <!-- Link to external JavaScript file for functionality -->
+  <script src="script.js"></script>
+</body>
+</html>
